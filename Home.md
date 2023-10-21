@@ -3,11 +3,10 @@
 
 - 📁 **[DatabaseManager.py](https://github.com/ArturVynokur/fluffy-guide/wiki/DatabaseManager.py)**: Модуль для управления базой данных проекта.
 - 📁 **[Grade.py](https://github.com/ArturVynokur/fluffy-guide/wiki/Grade.py)**: Модуль, описывающий структуру и функциональность оценок студентов.
-- 📁 **Medal.py**: Модуль, определяющий класс для медалей и их атрибутов.
-- 📁 **README.md**: Файл с описанием проекта (текущий файл).
-- 📁 **Students.py**: Модуль для работы с данными о студентах.
-- 📁 **Subject.py**: Модуль, определяющий класс для предметов и их свойств.
-- 📁 **config.py**: Конфигурационный файл, содержащий настройки проекта.
+- 📁 **[Medal.py](https://github.com/ArturVynokur/fluffy-guide/wiki/Medal.py)**: Модуль, определяющий класс для медалей и их атрибутов.
+- 📁 **[README.md](https://github.com/ArturVynokur/fluffy-guide/blob/main/README.md)**: Файл с описанием проекта (текущий файл).
+- 📁 **[Students.py](https://github.com/ArturVynokur/fluffy-guide/wiki/Students.py)**: Модуль для работы с данными о студентах.
+- 📁 **[Subject.[config.py](https://github.com/ArturVynokur/fluffy-guide/blob/main/config.py)config.py**: Конфигурационный файл, содержащий настройки проекта.
 - 📁 **main.py**: Главный исполняемый файл проекта, который объединяет функциональность других модулей.
 - 📁 **student.json**: Файл данных, используемых для хранения информации о студентах и их успехах.
 
