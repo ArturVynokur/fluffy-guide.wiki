@@ -1,0 +1,1 @@
+[wiki](https://github.com/ArturVynokur/fluffy-guide/wiki)
