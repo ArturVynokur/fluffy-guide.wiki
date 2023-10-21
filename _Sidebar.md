@@ -1,1 +1,1 @@
-[wiki](https://github.com/ArturVynokur/fluffy-guide/wiki)
+[Вернуться на главную страницу ](https://github.com/ArturVynokur/fluffy-guide/wiki)
